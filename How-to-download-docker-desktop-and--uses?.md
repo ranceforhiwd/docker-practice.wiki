@@ -6,11 +6,11 @@
 
 **Build docker image using docker file** : The docker build command builds Docker images from a Dockerfile and a "context". A build's context is the set of files located in the specified PATH or URL.
 - Following is the simple command for build docker image.
-**docker build -t <imageName> .**
+**docker build -t imageName .**
 
 **Run container using docker image** : The docker run command runs a command in a new container, pulling the image if needed and starting the container.
 - We need to use following command for run container.
-**docker container run -d -it <imageName>**
+**docker container run -d -it imageName**
 
 **References:**
 1. https://www.docker.com/products/docker-desktop/
